@@ -1,0 +1,6 @@
+org.springframework.context.ApplicationContextInitializer=\
+  com.github.diszexuf.spring.boot.starter.springbootstarterconcurrency.init.ConcurrencyApplicationContextInitializer
+org.springframework.boot.EnvironmentPostProcessor=\
+  com.github.diszexuf.spring.boot.starter.springbootstarterconcurrency.init.ConcurrencyEnvironmentPostProcessor
+org.springframework.boot.diagnostics.FailureAnalyzer=\
+  com.github.diszexuf.spring.boot.starter.springbootstarterconcurrency.analyzer.ConcurrencyFailureAnalyzer
